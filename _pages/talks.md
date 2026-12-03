@@ -12,4 +12,5 @@ nav_order: 3
 
 ## Invited Talks
 
+- Dec-23-2026: [NLP Colloquium](https://nlp-colloquium-jp.github.io/schedule/2026-12-23_daisuke-oba/), "生成過程に価値を見出す: 拡散言語モデルの学習と推論" (upcoming)
 - Jul-14-2026: [82nd Nagoya NLP Seminar](https://sites.google.com/site/nagoyanlpseminar/), "Beyond Autoregression: Designing the Generative Process of Diffusion Language Models" (自己回帰を超えて：拡散言語モデルの生成過程を設計する)
