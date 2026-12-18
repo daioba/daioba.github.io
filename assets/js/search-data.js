@@ -423,6 +423,9 @@ ninja.data = [{
           section: "News",},{id: "news-a-paper-was-accepted-at-iclr-2027",
           title: 'A paper was accepted at ICLR 2027',
           description: "",
+          section: "News",},{id: "news-will-give-an-invited-tutorial-on-diffusion-lms-at-nlp2027-on-mar-15-2027",
+          title: 'Will give an invited tutorial on diffusion LMs at NLP2027 on Mar 15,...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
